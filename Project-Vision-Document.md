@@ -11,54 +11,28 @@ The game will be developed for entertainment purposes. It will be designed so th
 
 3. 	Initial architecture:
 
-We have chosen to develop the game on android studio, for android devices. Alternatives considered were eclipse and xamarin for ios devices.
+We have chosen to develop the game on android studio, for android devices. Alternatives considered were eclipse and Xamarin for ios devices.
 Ultimately android studio was chosen based on the experience of the team and the available devices that could be used for testing.
 
 4. 	Scope/initial requirements:
 
 Our scope: 
 The game will deliver great story telling and entertainment to the user. It will be playable on devices from API 15 level and up. The base game development process will be finish by 21/10/16. 
-Game Requirements:
-Determine a narrative.
-Allow for custom naming
-Determine how navigation works
-Determine how traps and various obstacles interact with each other and the player.
-Player attributes
-Items
-Areas
+**Game Requirements**:
++ Determine a narrative.
++ Allow for custom naming
++ Determine how navigation works
++ Determine how traps and various obstacles interact with each other and the player.
++ Player attributes
++ Items
++ Areas
 
 Use-Case - A user will play in their spare time, such as on the train or during lunch breaks. It is designed to be entertaining while not too time consuming. 
 5. 	Cost estimation & Funding strategy:
 The project is aimed to be low cost financially, however very time consuming. 
 It is expected the team will apply 10 hours a week on the project development.
 6. 	Release plan:
-
 5 Iterations
-
-ID: 1
-Task Name: App accepts text and display resulting actions
-Predecessors: - 
-Duration: 1 week Beginning 21/09
-
-ID: 2
-Task Name: Player commands
-Predecessors: 1
-Duration: 1 week
-
-ID: 3
-Task Name: Player attributes + Game Objects
-Predecessors: 2,1
-Duration: 1 week
-
-ID: 4
-Task Name: Story
-Predecessors: 2, 3
-Duration 1 week
-
-ID: 5
-Task Name: Finalise gameplay + Testing
-Duration: All
-Duration 1 week - End date, 26/10
 
 
 7. 	Risks:
@@ -83,8 +57,9 @@ Small team therefore lots of work
 9. 	Software development process:
 Agile
 10.                       Other project details (where applicable):
-a.  	Sam - Project Manager, Tester and developer.
-	Josh - Developer, Tester, Writer
+a.  	Sam - Developer, Tester.
+	Josh - Developer, Tester
+	Thao - Project Manager, Writer
 b. 	budget constraints - time
 c.  	communication plans - Weekly meetings outside of tutorials
 d. 	escalation procedures - Good communication and working as a team to identify fixes.
