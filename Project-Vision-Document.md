@@ -33,6 +33,12 @@ The project is aimed to be low cost financially, however very time consuming.
 It is expected the team will apply 10 hours a week on the project development.
 6. 	Release plan:
 5 Iterations
+ID 	Task Name	Predecessors	Duration
+1	App accepts text and display resulting actions	Nothing	1 week - 21/09
+2	Player commands	1	1 week
+3	Player attributes + Game Objects	2,1	1 week
+4	Story	2, 3	1 week
+5	Finalise gameplay + Testing	All	1 week - 26/10
 
 
 7. 	Risks:
