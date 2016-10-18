@@ -63,9 +63,9 @@ Small team therefore lots of work
 9. 	Software development process:
 Agile
 10.                       Other project details (where applicable):
-a.  	Sam - Developer, Tester.
+a.  	Sam - Project Lead, Developer, Tester.
 	Josh - Developer, Tester
-	Thao - Project Manager, Writer
+	Thao - Product Owner, Writer
 b. 	budget constraints - time
 c.  	communication plans - Weekly meetings outside of tutorials
 d. 	escalation procedures - Good communication and working as a team to identify fixes.
