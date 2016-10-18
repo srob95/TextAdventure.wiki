@@ -6,5 +6,5 @@ Developers:
 
 Roles:
 + Josh -  Developer, Tester
-+ Sam -  Developer, Tester
-+ Thao - Project Manager, Writer
++ Sam -  Project Lead, Developer, Tester
++ Thao - Product Owner, Writer
