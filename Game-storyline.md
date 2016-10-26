@@ -22,3 +22,15 @@ Suddenly, the sky goes dark and you feel a burning sensation moving up from your
 
 So begins your adventure! 
 Find a way to escape your predicament and seek out the treasures that you have dreamed about!
+
+Chapter 7
+
+As you reach this room, you notice a small shaft of light coming from the far side of the room. You stumble forward, one agonising step at a time, willing the final reserves of your energy to get you to the door and to salvation. Your left hand grips the gem tightly, daring anything to pry it from your cold hands. You reach the door and fall to the ground, exhausted. Summoning that final vestige of your power, you lean against the door and push with everything you have left in this world.. 
+
+...the door doesn't budge...
+
+...then, a  slow rumbling sounds echoes through the room...
+
+...the door budges, further and further forward, letting light slowly reach in to bathe you... 
+
+...your vision blurs as the door slides fully open and the last thing you remember as you lose conscious is the blinding light of the sun and a small grin implanted on your face...
