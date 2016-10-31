@@ -1,19 +1,29 @@
 activity_main_drawer.xml
 
-
+> This unit of code creates the menu items
     <?xml version="1.0" encoding="utf-8"?>
     <menu xmlns:android="http://schemas.android.com/apk/res/android">
-> This unit of code creates the menu items
+
+> This part creates a "Background Story" menu item 
 
     <item
         android:id="@+id/nav_story"
         android:title="Background Story" />
+
+> This part creates a "Game Main" menu item 
+
     <item
         android:id="@+id/nav_gameMain"
         android:title="Game Main" />
+
+> This part creates a "Player Inventory" menu item 
+
     <item
         android:id="@+id/nav_inventory"
         android:title="Player Inventory" />
+
+> This part creates a "How to Play" menu item 
+
     <group android:id="@+id/helpGroup">
         <item
             android:id="@+id/nav_help"
@@ -21,7 +31,9 @@ activity_main_drawer.xml
     </group>
 
 </menu>
-------------------------
+
+---
+
 fragment_help.xml
 > This unit of code shows the help fragment that is shown when a user presses help in the menu
 
