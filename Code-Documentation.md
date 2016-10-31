@@ -1,6 +1,7 @@
 activity_main_drawer.xml
 
-> This unit of code creates the menu items
+> This xml file stores what menu items the user sees 
+
     <?xml version="1.0" encoding="utf-8"?>
     <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -35,7 +36,7 @@ activity_main_drawer.xml
 ---
 
 fragment_help.xml
-> This unit of code shows the help fragment that is shown when a user presses help in the menu
+> This xml file shows the help fragment that is shown when a user presses help in the menu
 
      <TextView
         android:layout_width="match_parent"
