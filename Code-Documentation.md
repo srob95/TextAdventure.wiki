@@ -154,4 +154,82 @@ side_nav_bar.xml
         android:type="linear" />
     </shape>
 ------------------------
+fragment_commands.xml
+> This xml file configures how a user can control the game
 
+    <?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+> Scrollview is the layout container that allows the game content to be larger than the device and be able to scroll
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_alignParentTop="true"
+        android:layout_toEndOf="@+id/descriptionView"
+        android:layout_toRightOf="@+id/descriptionView"
+        android:fillViewport="true">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <EditText
+                android:id="@+id/commandProcessor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Command"
+                android:paddingLeft="10sp"
+                android:paddingTop="10sp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true"
+                android:layout_toLeftOf="@+id/confirmButton"
+                android:layout_toStartOf="@+id/confirmButton" />
+
+> Button is used to create a confirmation button for the user
+
+            <Button
+                android:id="@+id/confirmButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Confirm"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true" />
+
+            <ScrollView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/scrollView2"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
+                android:layout_below="@+id/commandProcessor"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true"
+                android:layout_marginLeft="10sp"
+                android:layout_marginRight="10sp"
+                android:layout_marginTop="10sp"
+                android:layout_alignParentBottom="true">
+
+                <TextView
+                    android:id="@+id/responseText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:text="Begin"
+                    android:layout_below="@+id/commandProcessor"
+                    android:layout_centerHorizontal="true" />
+            </ScrollView>
+
+
+        </RelativeLayout>
+
+
+    </ScrollView>
+    </LinearLayout>
